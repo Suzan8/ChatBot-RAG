@@ -26,5 +26,21 @@ python 3.8 or later
    ```bash
    conda config --set auto_activate_base true
    ```
+## Installation
 
-  
+### Install required packages
+   ```bash
+   pip install -r requirements.txt
+   ```
+### setup the environment variables
+   ```bash
+   cp .env.examole .env
+   ```
+   set your environment variables in the `.env` file. like `OPENAI-API-KEY` value.
+## run the fast api server
+  ```bash
+  uvicorn main:app --reload --host 0.0.0.0 --port 5000
+  ```
+  ## postman collection
+  download the postman collection from [\assets\rag-app.postman_collection.json](\assets\rag-app.postman_collection.json)
+

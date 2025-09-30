@@ -1,0 +1,58 @@
+{
+	"info": {
+		"_postman_id": "d8bf591c-8910-48b6-9132-9e9ddb210d4a",
+		"name": "rag-app",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "48917596",
+		"_collection_link": "https://zozo-elshikh0-6087984.postman.co/workspace/Suzan-Mohamed's-Workspace~9a57e42b-adfe-434d-8018-0c8c2ed132f3/collection/48917596-d8bf591c-8910-48b6-9132-9e9ddb210d4a?action=share&source=collection_link&creator=48917596"
+	},
+	"item": [
+		{
+			"name": "welcome-request",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{api}}/welcome",
+					"host": [
+						"{{api}}"
+					],
+					"path": [
+						"welcome"
+					]
+				}
+			},
+			"response": []
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "api",
+			"value": ""
+		}
+	]
+}
